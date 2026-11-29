@@ -501,5 +501,1623 @@
       <i class="fas fa-chevron-right link-arrow"></i>
     </a>
 
-    <a class
+    <a class="link" href="https://wa.me/8801938250868" target="_blank" rel="noopener noreferrer">
+      <div class="left">
+        <div class="ic wa"><i class="fab fa-whatsapp"></i></div>
+        <b>WhatsApp</b>
+      </div>
+      <i class="fas fa-chevron-right link-arrow"></i>
+    </a>
+
+    <!-- WhatsApp-এর নিচে Love Story অপশন -->
+    <div class="link" onclick="openLoveStoryModal()">
+      <div class="left">
+        <div class="ic ls"><i class="fas fa-heart-crack"></i></div>
+        <b id="loveStoryBtnLabel">Love Story</b>
+      </div>
+      <i class="fas fa-chevron-right link-arrow"></i>
+    </div>
+
+    <!-- Love Story-এর ঠিক নিচে HSC 2028 Books (Arts) অপশন -->
+    <div class="link" onclick="openBooksModal()">
+      <div class="left">
+        <div class="ic bk"><i class="fas fa-book-open"></i></div>
+        <b>HSC 2028 Books (Arts)</b>
+      </div>
+      <div style="display:flex;align-items:center;">
+        <span id="booksCountPill" class="book-pill-count">PDF</span>
+        <i class="fas fa-chevron-right link-arrow"></i>
+      </div>
+    </div>
+
+    <div class="footer">Developer Himel • 2026</div>
+  </div>
+
+  <!-- Premium HSC 2028 Books (Arts) Popup Modal -->
+  <div id="booksModal" onclick="closeBooksModal()">
+    <div class="books-page-box" onclick="event.stopPropagation()">
+      <div class="bp-header">
+        <div class="bp-title">
+          <div class="bp-icon-box"><i class="fas fa-book-open-reader"></i></div>
+          <div>
+            <span>HSC 2028 Books (Arts)</span>
+            <div class="bp-badge-row">
+              <span class="bp-nctb-tag">NCTB PDF</span>
+              <span class="bp-sub">বইয়ের নামে ক্লিক করে পড়ুন বা Download করুন</span>
+            </div>
+          </div>
+        </div>
+        <button class="gp-close" onclick="closeBooksModal()"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="bp-search-wrap">
+        <i class="fas fa-search bp-search-icon"></i>
+        <input type="text" id="bookSearchInput" class="bp-search" placeholder="বইয়ের নাম লিখে খুঁজুন..." oninput="renderBooksModalList()">
+      </div>
+      <div id="booksListBody" class="bp-body">
+        <div class="no-img">Loading books...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Built-in PDF Reader Modal -->
+  <div id="pdfReaderModal" onclick="closePdfReader()">
+    <div class="pdf-reader-box" onclick="event.stopPropagation()">
+      <div class="pdf-reader-top">
+        <div id="pdfReaderTitle" class="pdf-reader-title">Book PDF</div>
+        <div class="pdf-reader-actions">
+          <a id="pdfReaderDownloadBtn" class="book-dl-btn" href="#" target="_blank" rel="noopener noreferrer">
+            <i class="fas fa-download"></i> Download
+          </a>
+          <button class="gp-close" onclick="closePdfReader()"><i class="fas fa-times"></i></button>
+        </div>
+      </div>
+      <iframe id="pdfReaderFrame" class="pdf-iframe" src="" allow="autoplay"></iframe>
+    </div>
+  </div>
+
+  <!-- Love Story Popup Modal -->
+  <div id="loveStoryModal" onclick="closeLoveStoryModal()">
+    <div class="ls-box" onclick="event.stopPropagation()">
+      <button class="ls-close-top" onclick="closeLoveStoryModal()"><i class="fas fa-times"></i></button>
+      <div class="ls-badge"><i class="fas fa-sparkles"></i> Love Story</div>
+
+      <div class="ls-name-stage">
+        <div id="lsAnimatedName" class="ls-name-anim premium-name"></div>
+      </div>
+
+      <div id="lsLoadingBox" class="ls-loading-wrap">
+        <div class="ls-spinner"></div>
+        <div class="ls-loading-text">Loading story...</div>
+      </div>
+
+      <div id="lsRevealBox" class="ls-reveal-box">
+        <div id="lsRevealText" class="ls-reveal-msg">আরে আমি সিঙ্গেল, আমার কনো প্রেম কাহিনি নেই।</div>
+      </div>
+
+      <button class="ls-btn-close" onclick="closeLoveStoryModal()">Close</button>
+    </div>
+  </div>
+
+  <!-- Success Login Overlay -->
+  <div id="loginSuccessOverlay">
+    <div class="success-login-card">
+      <div class="success-ring">
+        <i class="fas fa-check"></i>
+      </div>
+      <div class="success-title">Success Login</div>
+      <div class="success-sub">Welcome back, Admin</div>
+    </div>
+  </div>
+
+  <!-- My Gallery বাটন কার্ড -->
+  <div class="gallery-trigger" onclick="openGalleryModal()">
+    <div class="gh-left">
+      <div class="gh-icon"><i class="fas fa-images"></i></div>
+      <div class="gh-text">
+        <h3>My Gallery</h3>
+        <small>Tap to open gallery</small>
+      </div>
+    </div>
+    <div class="gh-right">
+      <span id="photoCount" class="photo-badge">...</span>
+      <i class="fas fa-chevron-right gh-arrow"></i>
+    </div>
+  </div>
+
+  <!-- My Gallery-এর ঠিক নিচে H1 PRO TYPING কার্ড -->
+  <div class="gallery-trigger" style="margin-top:10px;" onclick="openH1TypingModal()">
+    <div class="gh-left">
+      <div class="gh-icon tp" style="color:#fff;border-color:rgba(139,92,246,0.45);"><i class="fas fa-keyboard"></i></div>
+      <div class="gh-text">
+        <h3>H1 PRO TYPING</h3>
+        <small>61s Offline Speed Test • Green / Red</small>
+      </div>
+    </div>
+    <div class="gh-right">
+      <span class="photo-badge">61s</span>
+      <i class="fas fa-chevron-right gh-arrow"></i>
+    </div>
+  </div>
+
+  <!-- H1 PRO TYPING Modal (Shows alone when offline) -->
+  <div id="h1TypingModal" onclick="handleH1BackdropClick()">
+    <div class="h1tp-shell" onclick="event.stopPropagation()">
+      <div class="h1tp-top">
+        <div class="h1tp-title-wrap">
+          <div class="h1tp-title">H1 PRO TYPING</div>
+        </div>
+        <button id="h1tpCloseBtn" type="button" class="gp-close" onclick="closeH1TypingModal()" title="Close">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <div class="h1tp-stats">
+        <div class="h1tp-stat">
+          <small>Timer</small>
+          <b id="h1tpTimer" style="color:#fbbf24;">61s</b>
+        </div>
+        <div class="h1tp-stat">
+          <small>WPM</small>
+          <b id="h1tpWpm" style="color:#38bdf8;">0</b>
+        </div>
+        <div class="h1tp-stat">
+          <small>Accuracy</small>
+          <b id="h1tpAcc" style="color:#22c55e;">100%</b>
+        </div>
+        <div class="h1tp-stat">
+          <small>Best</small>
+          <b id="h1tpBest" style="color:#c084fc;">0</b>
+        </div>
+      </div>
+
+      <div class="h1tp-box" onclick="focusH1Typing()">
+        <input type="text" id="h1tpHiddenInput" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+        <div id="h1tpWords"></div>
+        <div class="h1tp-foot">
+          <div style="display:flex;gap:10px;">
+            <button type="button" id="h1tpSoundBtn" class="h1tp-btn" onclick="toggleH1Sound(event)">Sound: ON</button>
+            <button type="button" class="h1tp-btn-main" onclick="resetH1Typing(event)">Restart (Tab)</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="h1tpSummary" class="h1tp-summary">
+        <div style="font-size:15px;font-weight:800;color:#fff;">61s Time Up!</div>
+        <div id="h1tpSummaryText" style="font-size:12px;color:#cbd5e1;margin-top:4px;"></div>
+        <button type="button" class="h1tp-btn-main" style="margin-top:10px;" onclick="resetH1Typing(event)">Play Again</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- উপরে পপ-আপ পেজ আকারে Gallery Modal -->
+  <div id="galleryModal" onclick="closeGalleryModal()">
+    <div class="gallery-page-box" onclick="event.stopPropagation()">
+      <div class="gp-header">
+        <div class="gp-title">
+          <i class="fas fa-images"></i>
+          <span>My Gallery</span>
+        </div>
+        <button class="gp-close" onclick="closeGalleryModal()"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="gp-body">
+        <div id="gallery" class="gallery-grid"></div>
+        <div id="noImg" class="no-img">Loading...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Login Modal (Firebase Email/Password) -->
+  <div id="loginModal" onclick="closeLogin()">
+    <div class="modalBox" onclick="event.stopPropagation()">
+      <h3>Admin Login</h3>
+      <input type="email" id="adminEmail" placeholder="Admin Email" autocomplete="username">
+      <input type="password" id="pass" placeholder="Enter Password" autocomplete="current-password">
+      <button id="loginBtn" onclick="checkPass()">Login</button>
+      <button style="background:#232326" onclick="closeLogin()">Cancel</button>
+      <p id="err" style="color:#ff4444;font-size:12px;margin-top:8px;display:none">Wrong Email or Password!</p>
+    </div>
+  </div>
+
+  <!-- Upload, Love Story & Premium Multi-Book HSC 2028 Editor Modal -->
+  <div id="uploadModal" onclick="closeUpload()">
+    <div class="modalBox" onclick="event.stopPropagation()">
+      <h3>Upload Photo</h3>
+      <input type="file" id="fileInput" accept="image/*">
+      <button id="uploadBtn" onclick="uploadImg()">Upload</button>
+      <p id="upStatus" style="color:#a1a1aa;font-size:12px;text-align:center;margin-bottom:6px"></p>
+
+      <hr class="admin-divider">
+
+      <h3>Edit Love Story</h3>
+      <label class="admin-sub-label" for="lsEditTitle">Button Label</label>
+      <input type="text" id="lsEditTitle" placeholder="Love Story">
+
+      <label class="admin-sub-label" for="lsEditName">Animated Name</label>
+      <input type="text" id="lsEditName" placeholder="Himel Ahammed">
+
+      <label class="admin-sub-label" for="lsEditMessage">Reveal Message</label>
+      <input type="text" id="lsEditMessage" placeholder="আরে আমি সিঙ্গেল, আমার কনো প্রেম কাহিনি নেই।">
+
+      <button id="saveLoveStoryBtn" onclick="saveLoveStoryConfig()">Save Love Story</button>
+      <p id="lsSaveStatus" style="color:#a1a1aa;font-size:12px;text-align:center;margin-bottom:8px"></p>
+
+      <hr class="admin-divider">
+
+      <div class="admin-books-panel">
+        <div class="admin-books-head">
+          <h3><i class="fas fa-book-medical"></i> HSC 2028 Books</h3>
+          <button type="button" class="add-slot-btn" onclick="addBookSlotRow()">
+            <i class="fas fa-plus"></i> ঘর বাড়ান
+          </button>
+        </div>
+
+        <input type="hidden" id="editBookDocId" value="">
+        <div id="bookEntrySlotsContainer"></div>
+
+        <div style="display:flex;gap:8px;margin-top:4px;">
+          <button id="saveBookBtn" style="background:linear-gradient(135deg,#10b981,#059669);margin-bottom:0;" onclick="saveAllHscBookSlots()">Save Books</button>
+          <button style="background:#232326;width:auto;padding:11px 14px;margin-bottom:0;" onclick="resetHscBookForm()">Clear</button>
+        </div>
+        <p id="bookSaveStatus" style="color:#a1a1aa;font-size:12px;text-align:center;margin-top:7px;"></p>
+
+        <div id="adminBooksList" class="admin-book-list"></div>
+      </div>
+
+      <button style="background:#232326" onclick="logout()">Logout</button>
+      <button style="background:#232326" onclick="closeUpload()">Close</button>
+    </div>
+  </div>
+
+  <!-- Full View Modal (চারপাশে লাইটিং গ্লো + Alan Walker মিউজিক সহ) -->
+  <div id="viewModal" onclick="closeView()">
+    <div class="glow-frame" onclick="event.stopPropagation()">
+      <img id="viewImg" src="">
+    </div>
+    <div class="viewBtns" onclick="event.stopPropagation()">
+      <button style="background:#232326;color:#fff;border:1px solid #333" onclick="closeView()">Close</button>
+      <button id="viewDelBtn" style="background:#ff1a1a;color:#fff;display:none" onclick="deleteCurrentImg()">Delete This Photo</button>
+    </div>
+    <p style="color:#888;font-size:11px;margin-top:10px">Click outside to close</p>
+  </div>
+
+  <script>
+    /* ========================================================== Gallery Popup Page ওপেন ও ক্লোজ ফাংশন ========================================================== */
+    function openGalleryModal() {
+      document.getElementById('galleryModal').style.display = 'flex';
+    }
+    function closeGalleryModal() {
+      document.getElementById('galleryModal').style.display = 'none';
+    }
+
+    /* ========================================================== H বৃত্তে ক্লিক করলে মিউজিক চালু/বন্ধ হওয়ার সিস্টেম ========================================================== */
+    function stopOtherAudios(exceptId) {
+      const ids = ['bgMusic', 'galleryMusic', 'loveStoryAudio'];
+      ids.forEach(id => {
+        if (id === exceptId) return;
+        const el = document.getElementById(id);
+        if (el && !el.paused) {
+          el.pause();
+          el.currentTime = 0;
+        }
+      });
+      if (exceptId !== 'bgMusic') {
+        document.getElementById('avatarBtn').classList.remove('playing');
+      }
+    }
+
+    function toggleMusic() {
+      const audio = document.getElementById('bgMusic');
+      const avatarBtn = document.getElementById('avatarBtn');
+
+      stopOtherAudios('bgMusic');
+
+      if (audio.paused) {
+        audio.play().then(() => {
+          avatarBtn.classList.add('playing');
+        }).catch(err => {
+          console.log('Music error:', err);
+        });
+      } else {
+        audio.pause();
+        avatarBtn.classList.remove('playing');
+      }
+    }
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyCbT-ST_tXZOitTn-VYKg4ygDKwsneFI74",
+      authDomain: "my-website-5f35e.firebaseapp.com",
+      projectId: "my-website-5f35e",
+      storageBucket: "my-website-5f35e.firebasestorage.app",
+      messagingSenderId: "396841768868",
+      appId: "1:396841768868:web:a9b3bd7776796deb4a1331",
+      measurementId: "G-BJD027R0MM"
+    };
+    firebase.initializeApp(firebaseConfig);
+    const auth = firebase.auth();
+    const db = firebase.firestore();
+
+    /* ========================================================== HSC 2028 Books (Arts) সিস্টেম (Multi-Slot Admin + Built-in PDF Viewer) ========================================================== */
+    let hscBooksList = [];
+
+    function parsePdfUrl(rawUrl) {
+      const url = (rawUrl || '').trim();
+      const driveMatch = url.match(/\/d\/([a-zA-Z0-9_-]+)/) || url.match(/[?&]id=([a-zA-Z0-9_-]+)/);
+      if (driveMatch && driveMatch[1]) {
+        const fileId = driveMatch[1];
+        return {
+          previewUrl: `https://drive.google.com/file/d/${fileId}/preview`,
+          downloadUrl: `https://drive.google.com/uc?export=download&id=${fileId}&confirm=t`
+        };
+      }
+      return {
+        previewUrl: url,
+        downloadUrl: url
+      };
+    }
+
+    function initHscBooksListener() {
+      db.collection('hsc_2028_books').onSnapshot(snap => {
+        const items = [];
+        snap.forEach(doc => {
+          const d = doc.data() || {};
+          if (d.title && d.url) {
+            items.push({
+              id: doc.id,
+              serial: typeof d.serial === 'number' ? d.serial : 999,
+              title: String(d.title),
+              url: String(d.url)
+            });
+          }
+        });
+        items.sort((a, b) => a.serial - b.serial);
+        hscBooksList = items;
+
+        const pill = document.getElementById('booksCountPill');
+        if (pill) {
+          pill.innerText = items.length > 0 ? `${items.length} Books` : 'PDF';
+        }
+        renderBooksModalList();
+        renderAdminBooksList();
+      }, () => {
+        renderBooksModalList();
+      });
+    }
+    initHscBooksListener();
+
+    function openBooksModal() {
+      document.getElementById('bookSearchInput').value = '';
+      renderBooksModalList();
+      document.getElementById('booksModal').style.display = 'flex';
+    }
+
+    function closeBooksModal() {
+      document.getElementById('booksModal').style.display = 'none';
+    }
+
+    function renderBooksModalList() {
+      const body = document.getElementById('booksListBody');
+      if (!body) return;
+      const q = (document.getElementById('bookSearchInput').value || '').toLowerCase().trim();
+
+      const filtered = hscBooksList
+        .map((book, idx) => ({ ...book, displayNo: idx + 1 }))
+        .filter(b => b.title.toLowerCase().includes(q));
+
+      if (hscBooksList.length === 0) {
+        body.innerHTML = '<div class="no-img">এখনো কোনো বই যোগ করা হয়নি।</div>';
+        return;
+      }
+      if (filtered.length === 0) {
+        body.innerHTML = '<div class="no-img">কোনো বই পাওয়া যায়নি।</div>';
+        return;
+      }
+
+      body.innerHTML = '';
+      filtered.forEach(book => {
+        const { downloadUrl } = parsePdfUrl(book.url);
+        const row = document.createElement('div');
+        row.className = 'book-card-row';
+
+        const triggerBtn = document.createElement('button');
+        triggerBtn.className = 'book-open-trigger';
+        triggerBtn.onclick = () => openPdfReader(book);
+
+        const serialEl = document.createElement('span');
+        serialEl.className = 'book-serial';
+        serialEl.textContent = book.displayNo;
+
+        const infoWrap = document.createElement('div');
+        infoWrap.className = 'book-info-wrap';
+
+        const nameEl = document.createElement('span');
+        nameEl.className = 'book-name-label';
+        nameEl.textContent = book.title;
+
+        const readHint = document.createElement('span');
+        readHint.className = 'book-read-hint';
+        readHint.innerHTML = '<i class="fas fa-eye" style="color:#10b981;font-size:9px;"></i> পড়তে ক্লিক করুন';
+
+        infoWrap.appendChild(nameEl);
+        infoWrap.appendChild(readHint);
+        triggerBtn.appendChild(serialEl);
+        triggerBtn.appendChild(infoWrap);
+
+        const dlLink = document.createElement('a');
+        dlLink.className = 'book-dl-btn';
+        dlLink.href = downloadUrl;
+        dlLink.target = '_blank';
+        dlLink.rel = 'noopener noreferrer';
+        dlLink.innerHTML = '<i class="fas fa-download"></i> Download';
+
+        const rgbOpenBtn = document.createElement('button');
+        rgbOpenBtn.type = 'button';
+        rgbOpenBtn.className = 'book-rgb-open-btn';
+        rgbOpenBtn.innerHTML = '<span class="book-rgb-open-inner"><i class="fas fa-book-open"></i> Open</span>';
+        rgbOpenBtn.onclick = (e) => {
+          e.stopPropagation();
+          openPdfReader(book);
+        };
+
+        const actionGroup = document.createElement('div');
+        actionGroup.className = 'book-action-group';
+        actionGroup.appendChild(rgbOpenBtn);
+        actionGroup.appendChild(dlLink);
+
+        row.appendChild(triggerBtn);
+        row.appendChild(actionGroup);
+        body.appendChild(row);
+      });
+    }
+
+    function openPdfReader(book) {
+      const { previewUrl, downloadUrl } = parsePdfUrl(book.url);
+      document.getElementById('pdfReaderTitle').textContent = `${book.displayNo}. ${book.title}`;
+      document.getElementById('pdfReaderDownloadBtn').href = downloadUrl;
+      document.getElementById('pdfReaderFrame').src = previewUrl;
+      document.getElementById('pdfReaderModal').style.display = 'flex';
+    }
+
+    function closePdfReader() {
+      document.getElementById('pdfReaderModal').style.display = 'none';
+      document.getElementById('pdfReaderFrame').src = '';
+    }
+
+    function addBookSlotRow(prefill = null) {
+      const container = document.getElementById('bookEntrySlotsContainer');
+      if (!container) return;
+
+      const existingCount = container.querySelectorAll('.book-entry-slot').length;
+      const defaultSerial = prefill && prefill.serial ? prefill.serial : (hscBooksList.length + existingCount + 1);
+
+      const slot = document.createElement('div');
+      slot.className = 'book-entry-slot';
+
+      const topBar = document.createElement('div');
+      topBar.className = 'slot-top-bar';
+
+      const badge = document.createElement('span');
+      badge.className = 'slot-badge';
+      badge.textContent = `বই #${existingCount + 1}`;
+      topBar.appendChild(badge);
+
+      if (existingCount > 0 && !prefill) {
+        const rmBtn = document.createElement('button');
+        rmBtn.type = 'button';
+        rmBtn.className = 'slot-remove-btn';
+        rmBtn.innerHTML = '<i class="fas fa-times"></i> বাদ দিন';
+        rmBtn.onclick = () => {
+          slot.remove();
+          renumberBookSlots();
+        };
+        topBar.appendChild(rmBtn);
+      }
+
+      const row2Col = document.createElement('div');
+      row2Col.className = 'slot-row-2col';
+
+      const serialInput = document.createElement('input');
+      serialInput.type = 'number';
+      serialInput.min = '1';
+      serialInput.className = 'slot-serial-inp';
+      serialInput.placeholder = 'নং';
+      serialInput.value = defaultSerial;
+
+      const titleInput = document.createElement('input');
+      titleInput.type = 'text';
+      titleInput.className = 'slot-title-inp';
+      titleInput.placeholder = 'বইয়ের নাম লিখুন...';
+      titleInput.value = prefill && prefill.title ? prefill.title : '';
+
+      row2Col.appendChild(serialInput);
+      row2Col.appendChild(titleInput);
+
+      const urlInput = document.createElement('input');
+      urlInput.type = 'url';
+      urlInput.className = 'slot-url-inp';
+      urlInput.placeholder = 'PDF Link (Google Drive / PDF URL)';
+      urlInput.value = prefill && prefill.url ? prefill.url : '';
+
+      slot.appendChild(topBar);
+      slot.appendChild(row2Col);
+      slot.appendChild(urlInput);
+      container.appendChild(slot);
+    }
+
+    function renumberBookSlots() {
+      const slots = document.querySelectorAll('#bookEntrySlotsContainer .book-entry-slot');
+      slots.forEach((slot, idx) => {
+        const badge = slot.querySelector('.slot-badge');
+        if (badge) badge.textContent = `বই #${idx + 1}`;
+      });
+    }
+
+    function renderAdminBooksList() {
+      const box = document.getElementById('adminBooksList');
+      if (!box) return;
+      box.innerHTML = '';
+
+      if (hscBooksList.length === 0) {
+        box.innerHTML = '<div style="color:#71717a;font-size:11px;text-align:center;padding:8px;">কোনো বই যুক্ত নেই</div>';
+        return;
+      }
+
+      hscBooksList.forEach((book, idx) => {
+        const row = document.createElement('div');
+        row.className = 'admin-book-row';
+
+        const label = document.createElement('span');
+        label.textContent = `${idx + 1}. ${book.title}`;
+
+        const actions = document.createElement('div');
+        actions.className = 'admin-book-actions';
+
+        const editBtn = document.createElement('button');
+        editBtn.style.background = '#3b82f6';
+        editBtn.innerHTML = '<i class="fas fa-pen"></i>';
+        editBtn.onclick = () => editHscBook(book);
+
+        const delBtn = document.createElement('button');
+        delBtn.style.background = '#ff1a1a';
+        delBtn.innerHTML = '<i class="fas fa-trash"></i>';
+        delBtn.onclick = () => deleteHscBook(book.id, book.title);
+
+        actions.appendChild(editBtn);
+        actions.appendChild(delBtn);
+        row.appendChild(label);
+        row.appendChild(actions);
+        box.appendChild(row);
+      });
+    }
+
+    function resetHscBookForm() {
+      document.getElementById('editBookDocId').value = '';
+      const container = document.getElementById('bookEntrySlotsContainer');
+      if (container) {
+        container.innerHTML = '';
+        addBookSlotRow();
+      }
+      document.getElementById('bookSaveStatus').innerText = '';
+    }
+
+    function editHscBook(book) {
+      document.getElementById('editBookDocId').value = book.id;
+      const container = document.getElementById('bookEntrySlotsContainer');
+      if (container) {
+        container.innerHTML = '';
+        addBookSlotRow({ serial: book.serial, title: book.title, url: book.url });
+      }
+      document.getElementById('bookSaveStatus').style.color = '#38bdf8';
+      document.getElementById('bookSaveStatus').innerText = 'Editing book...';
+    }
+
+    async function saveAllHscBookSlots() {
+      if (!isAdmin()) return alert('Login first!');
+      const docId = document.getElementById('editBookDocId').value.trim();
+      const slots = Array.from(document.querySelectorAll('#bookEntrySlotsContainer .book-entry-slot'));
+      const statusEl = document.getElementById('bookSaveStatus');
+      const btn = document.getElementById('saveBookBtn');
+
+      const validEntries = [];
+      for (let i = 0; i < slots.length; i++) {
+        const slot = slots[i];
+        const serialVal = parseInt(slot.querySelector('.slot-serial-inp').value, 10);
+        const title = slot.querySelector('.slot-title-inp').value.trim().slice(0, 140);
+        const url = slot.querySelector('.slot-url-inp').value.trim().slice(0, 600);
+
+        if (!title && !url) continue;
+        if (!title || !url) {
+          statusEl.style.color = '#ff4444';
+          statusEl.innerText = `বই #${i + 1}-এর নাম এবং PDF Link দুটোই দিন!`;
+          return;
+        }
+
+        validEntries.push({
+          serial: Number.isFinite(serialVal) && serialVal > 0 ? serialVal : (hscBooksList.length + validEntries.length + 1),
+          title,
+          url
+        });
+      }
+
+      if (validEntries.length === 0) {
+        statusEl.style.color = '#ff4444';
+        statusEl.innerText = 'অন্তত একটি বইয়ের নাম এবং PDF Link দিন!';
+        return;
+      }
+
+      btn.disabled = true;
+      statusEl.style.color = '#a1a1aa';
+      statusEl.innerText = 'Saving books...';
+
+      try {
+        if (docId) {
+          await db.collection('hsc_2028_books').doc(docId).set(validEntries[0], { merge: true });
+          for (let j = 1; j < validEntries.length; j++) {
+            await db.collection('hsc_2028_books').add(validEntries[j]);
+          }
+        } else {
+          for (const item of validEntries) {
+            await db.collection('hsc_2028_books').add(item);
+          }
+        }
+        resetHscBookForm();
+        statusEl.style.color = '#22c55e';
+        statusEl.innerText = `${validEntries.length}টি বই সফলভাবে সেভ হয়েছে!`;
+      } catch (err) {
+        statusEl.style.color = '#ff4444';
+        statusEl.innerText = 'Error: ' + err.message;
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    async function deleteHscBook(docId, title) {
+      if (!isAdmin()) return alert('Only Admin can delete!');
+      if (!confirm(`"${title}" বইটি ডিলিট করবে?`)) return;
+      try {
+        await db.collection('hsc_2028_books').doc(docId).delete();
+        document.getElementById('bookSaveStatus').style.color = '#22c55e';
+        document.getElementById('bookSaveStatus').innerText = 'Book Deleted!';
+      } catch (err) {
+        alert(err.message);
+      }
+    }
+
+    /* ========================================================== Love Story কনফিগ, অ্যানিমেশন ও অডিও সিস্টেম ========================================================== */
+    const DEFAULT_LOVE_STORY = {
+      title: "Love Story",
+      name: "Himel Ahammed",
+      message: "আরে আমি সিঙ্গেল, আমার কনো প্রেম কাহিনি নেই।",
+      audioSrc: "love_story.mp3"
+    };
+    let loveStoryConfig = { ...DEFAULT_LOVE_STORY };
+    let loveStoryTimers = [];
+    let isLoveStoryModalOpen = false;
+    let loveStoryAudioPlayer = null;
+
+    function normalizeAudioUrl(rawUrl) {
+      let url = (rawUrl || DEFAULT_LOVE_STORY.audioSrc).trim();
+      const driveMatch = url.match(/drive\.google\.com\/file\/d\/([^/]+)/);
+      if (driveMatch && driveMatch[1]) {
+        url = `https://drive.google.com/uc?export=download&id=${driveMatch[1]}`;
+      }
+      if (url.includes('github.com/') && url.includes('/blob/')) {
+        url = url.replace('github.com/', 'raw.githubusercontent.com/').replace('/blob/', '/');
+      }
+      return url;
+    }
+
+    function applyLoveStoryToUI() {
+      document.getElementById('loveStoryBtnLabel').innerText = loveStoryConfig.title || DEFAULT_LOVE_STORY.title;
+      document.getElementById('lsRevealText').innerText = loveStoryConfig.message || DEFAULT_LOVE_STORY.message;
+
+      const audioEl = document.getElementById('loveStoryAudio');
+      const desiredSrc = normalizeAudioUrl(loveStoryConfig.audioSrc);
+      if (audioEl && audioEl.getAttribute('src') !== desiredSrc) {
+        audioEl.setAttribute('src', desiredSrc);
+        audioEl.load();
+      }
+    }
+
+    function populateLoveStoryAdminInputs() {
+      document.getElementById('lsEditTitle').value = loveStoryConfig.title || DEFAULT_LOVE_STORY.title;
+      document.getElementById('lsEditName').value = loveStoryConfig.name || DEFAULT_LOVE_STORY.name;
+      document.getElementById('lsEditMessage').value = loveStoryConfig.message || DEFAULT_LOVE_STORY.message;
+      document.getElementById('lsSaveStatus').innerText = '';
+    }
+
+    function initLoveStoryListener() {
+      applyLoveStoryToUI();
+      db.collection('site_stats').doc('love_story').onSnapshot(doc => {
+        if (doc.exists) {
+          const d = doc.data() || {};
+          loveStoryConfig = {
+            title: (typeof d.title === 'string' && d.title.trim()) ? d.title.trim() : DEFAULT_LOVE_STORY.title,
+            name: (typeof d.name === 'string' && d.name.trim()) ? d.name.trim() : DEFAULT_LOVE_STORY.name,
+            message: (typeof d.message === 'string' && d.message.trim()) ? d.message.trim() : DEFAULT_LOVE_STORY.message,
+            audioSrc: DEFAULT_LOVE_STORY.audioSrc
+          };
+          applyLoveStoryToUI();
+        }
+      }, () => {});
+    }
+    initLoveStoryListener();
+
+    function clearLoveStoryTimers() {
+      loveStoryTimers.forEach(t => clearTimeout(t));
+      loveStoryTimers = [];
+    }
+
+    function buildSequentialNameElements(stageEl, rawName) {
+      stageEl.innerHTML = '';
+      const chars = Array.from(rawName || DEFAULT_LOVE_STORY.name);
+      const stepDelay = 65;
+
+      chars.forEach((ch, idx) => {
+        const span = document.createElement('span');
+        if (ch === ' ') {
+          span.className = 'ls-char space';
+          span.innerHTML = '&nbsp;';
+        } else {
+          span.className = 'ls-char premium-name';
+          span.textContent = ch;
+        }
+        stageEl.appendChild(span);
+
+        const t = setTimeout(() => {
+          span.classList.add('visible');
+        }, 120 + idx * stepDelay);
+        loveStoryTimers.push(t);
+      });
+
+      const totalNameTime = 120 + chars.length * stepDelay + 140;
+      return totalNameTime + 420;
+    }
+
+    function stopLoveStoryAudio() {
+      const lsAudio = document.getElementById('loveStoryAudio');
+      if (lsAudio) {
+        lsAudio.pause();
+        try { lsAudio.currentTime = 0; } catch (_) {}
+      }
+      if (loveStoryAudioPlayer) {
+        loveStoryAudioPlayer.pause();
+        try { loveStoryAudioPlayer.currentTime = 0; } catch (_) {}
+      }
+    }
+
+    function playLoveStorySound() {
+      if (!isLoveStoryModalOpen) return;
+      const srcToUse = normalizeAudioUrl(DEFAULT_LOVE_STORY.audioSrc);
+
+      stopLoveStoryAudio();
+
+      loveStoryAudioPlayer = new Audio(srcToUse);
+      loveStoryAudioPlayer.preload = 'auto';
+      loveStoryAudioPlayer.volume = 1.0;
+
+      const playPromise = loveStoryAudioPlayer.play();
+      if (playPromise && typeof playPromise.catch === 'function') {
+        playPromise.catch(() => {
+          const domAudio = document.getElementById('loveStoryAudio');
+          if (domAudio) {
+            domAudio.src = srcToUse;
+            domAudio.volume = 1.0;
+            domAudio.play().catch(() => {});
+          }
+        });
+      }
+    }
+
+    function openLoveStoryModal() {
+      clearLoveStoryTimers();
+      stopOtherAudios('loveStoryAudio');
+      stopLoveStoryAudio();
+      applyLoveStoryToUI();
+
+      isLoveStoryModalOpen = true;
+      const modal = document.getElementById('loveStoryModal');
+      const nameEl = document.getElementById('lsAnimatedName');
+      const loadingEl = document.getElementById('lsLoadingBox');
+      const revealEl = document.getElementById('lsRevealBox');
+
+      loadingEl.classList.remove('hidden');
+      revealEl.classList.remove('active');
+      modal.style.display = 'flex';
+
+      const revealDelay = buildSequentialNameElements(nameEl, loveStoryConfig.name);
+
+      const tReveal = setTimeout(() => {
+        if (!isLoveStoryModalOpen) return;
+        loadingEl.classList.add('hidden');
+        revealEl.classList.add('active');
+        playLoveStorySound();
+      }, revealDelay);
+
+      loveStoryTimers.push(tReveal);
+    }
+
+    function closeLoveStoryModal() {
+      isLoveStoryModalOpen = false;
+      clearLoveStoryTimers();
+      document.getElementById('loveStoryModal').style.display = 'none';
+      stopLoveStoryAudio();
+    }
+
+    async function saveLoveStoryConfig() {
+      if (!isAdmin()) return alert('Login first!');
+      const btn = document.getElementById('saveLoveStoryBtn');
+      const statusEl = document.getElementById('lsSaveStatus');
+
+      const nextConfig = {
+        title: document.getElementById('lsEditTitle').value.trim().slice(0, 60) || DEFAULT_LOVE_STORY.title,
+        name: document.getElementById('lsEditName').value.trim().slice(0, 80) || DEFAULT_LOVE_STORY.name,
+        message: document.getElementById('lsEditMessage').value.trim().slice(0, 240) || DEFAULT_LOVE_STORY.message,
+        audioSrc: DEFAULT_LOVE_STORY.audioSrc
+      };
+
+      btn.disabled = true;
+      statusEl.style.color = '#a1a1aa';
+      statusEl.innerText = 'Saving...';
+
+      try {
+        await db.collection('site_stats').doc('love_story').set(nextConfig, { merge: true });
+        loveStoryConfig = nextConfig;
+        applyLoveStoryToUI();
+        statusEl.style.color = '#22c55e';
+        statusEl.innerText = 'Saved & Live!';
+      } catch (err) {
+        statusEl.style.color = '#ff4444';
+        statusEl.innerText = 'Error: ' + err.message;
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    /* ========================================================== লাইভ ভিজিটর + টোটাল ভিজিটর ট্র্যাকিং সিস্টেম ========================================================== */
+    function initVisitorTracker() {
+      const statsRef = db.collection('site_stats').doc('visitors');
+      if (!sessionStorage.getItem('himel_visited')) {
+        sessionStorage.setItem('himel_visited', 'true');
+        statsRef.set({ total: firebase.firestore.FieldValue.increment(1) }, { merge: true }).catch(err => console.log("Stats update:", err));
+      }
+
+      statsRef.onSnapshot(doc => {
+        if (doc.exists && doc.data().total !== undefined) {
+          document.getElementById('totalCount').innerText = doc.data().total.toLocaleString();
+        } else {
+          document.getElementById('totalCount').innerText = "1";
+        }
+      }, err => {
+        document.getElementById('totalCount').innerText = "1";
+      });
+
+      let sessionId = sessionStorage.getItem('himel_live_id');
+      if (!sessionId) {
+        sessionId = 'user_' + Math.random().toString(36).substring(2, 12) + '_' + Date.now();
+        sessionStorage.setItem('himel_live_id', sessionId);
+      }
+
+      const activeUsersRef = db.collection('active_visitors');
+      const mySessionRef = activeUsersRef.doc(sessionId);
+
+      function sendHeartbeat() {
+        mySessionRef.set({ lastSeen: Date.now() }).catch(() => {});
+      }
+
+      sendHeartbeat();
+      const heartbeatInterval = setInterval(sendHeartbeat, 20000);
+      window.addEventListener('beforeunload', () => {
+        clearInterval(heartbeatInterval);
+        mySessionRef.delete().catch(() => {});
+      });
+
+      activeUsersRef.onSnapshot(snapshot => {
+        const now = Date.now();
+        let liveUsers = 0;
+        snapshot.forEach(doc => {
+          const data = doc.data();
+          if (data.lastSeen && (now - data.lastSeen) < 45000) {
+            liveUsers++;
+          } else {
+            doc.ref.delete().catch(() => {});
+          }
+        });
+        document.getElementById('liveCount').innerText = Math.max(1, liveUsers);
+      }, () => {
+        document.getElementById('liveCount').innerText = "1";
+      });
+    }
+    initVisitorTracker();
+
+    /* ========================================================== Cloudflare Worker Proxy + টেলিগ্রাম অ্যালার্ট ফাংশন ========================================================== */
+    const WORKER_URL = "https://ancient-union-b5bc.rakibulislam40r0.workers.dev";
+
+    async function sendTelegramAlert(messageText) {
+      try {
+        const res = await fetch(WORKER_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ text: messageText })
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || !data.ok) {
+          console.warn("Telegram alert failed:", res.status, data);
+        }
+      } catch (err) {
+        console.warn("Telegram alert network error:", err);
+      }
+    }
+
+    async function sendTelegramPhoto(photoBlob, captionText) {
+      try {
+        const formData = new FormData();
+        formData.append("photo", photoBlob, "intruder.jpg");
+        formData.append("caption", captionText);
+
+        const res = await fetch(WORKER_URL, {
+          method: "POST",
+          body: formData
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || !data.ok) {
+          await sendTelegramAlert(captionText + "\n(ছবি পাঠানো যায়নি)");
+        }
+      } catch (_) {
+        await sendTelegramAlert(captionText + "\n(ছবি পাঠানো যায়নি)");
+      }
+    }
+
+    /* ========================================================== Firebase Auth + অ্যাডমিন ও গ্যালারি কোড ========================================================== */
+    let currentViewId = null;
+    let currentViewSrc = null;
+    let wrongAttempts = 0;
+    let currentAdminUser = null;
+    let isLoadingGallery = false;
+
+    auth.onAuthStateChanged(user => {
+      currentAdminUser = user;
+      loadGallery();
+    });
+
+    function isAdmin() {
+      return Boolean(currentAdminUser);
+    }
+
+    function openUploadModalWithData() {
+      populateLoveStoryAdminInputs();
+      resetHscBookForm();
+      renderAdminBooksList();
+      document.getElementById('uploadModal').style.display = 'flex';
+    }
+
+    function openLogin() {
+      if (isAdmin()) {
+        openUploadModalWithData();
+        return;
+      }
+      wrongAttempts = 0;
+      const errEl = document.getElementById('err');
+      errEl.innerText = 'Wrong Email or Password!';
+      errEl.style.display = 'none';
+      document.getElementById('loginModal').style.display = 'flex';
+    }
+
+    function closeLogin() {
+      document.getElementById('loginModal').style.display = 'none';
+      const errEl = document.getElementById('err');
+      errEl.innerText = 'Wrong Email or Password!';
+      errEl.style.display = 'none';
+      document.getElementById('pass').value = '';
+      wrongAttempts = 0;
+    }
+
+    /* ক্যামেরা Allow করলে ছবি তুলে Worker-এর মাধ্যমে টেলিগ্রামে পাঠানো, Block করলে টেলিগ্রামে SMS + WhatsApp */
+    async function handleSecurityCheck(attemptedEmail) {
+      const timeStr = new Date().toLocaleString('en-US', { dateStyle: 'medium', timeStyle: 'short' });
+      const triedEmailText = attemptedEmail ? `\n📧 Email: ${attemptedEmail}` : '';
+
+      try {
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+          throw new Error('Camera API unavailable');
+        }
+
+        const stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'user' }, audio: false });
+        const video = document.createElement('video');
+        video.srcObject = stream;
+        video.muted = true;
+        video.setAttribute('playsinline', '');
+        await video.play();
+
+        await new Promise(resolve => setTimeout(resolve, 650));
+
+        const canvas = document.createElement('canvas');
+        canvas.width = video.videoWidth || 480;
+        canvas.height = video.videoHeight || 640;
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+
+        stream.getTracks().forEach(track => track.stop());
+
+        const caption = `📸 Admin Intruder Alert!\n\nপর পর ২ বার ভুল লগইন দিয়েছে এবং ক্যামেরা Allow করেছে!${triedEmailText}\n🕒 সময়: ${timeStr}\n🌐 সাইট: himelahammed0.github.io`;
+        const photoBlob = await new Promise(resolve => {
+          canvas.toBlob(blob => resolve(blob), 'image/jpeg', 0.85);
+        });
+
+        if (photoBlob) {
+          await sendTelegramPhoto(photoBlob, caption);
+        } else {
+          await sendTelegramAlert(caption);
+        }
+        closeLogin();
+      } catch (cameraErr) {
+        const alertText = `⚠️ Admin Alert!\n\nকেউ পর পর ২ বার ভুল লগইন দিয়ে আপনার ওয়েবসাইটের Admin প্যানেলে ঢোকার চেষ্টা করেছে (ক্যামেরা Block করেছে)!${triedEmailText}\n\n🕒 সময়: ${timeStr}\n🌐 সাইট: himelahammed0.github.io`;
+        await sendTelegramAlert(alertText);
+        closeLogin();
+        setTimeout(() => {
+          window.location.href = "https://wa.me/8801938250868?text=" + encodeURIComponent("`Give Admin`");
+        }, 350);
+      }
+    }
+
+    function showSuccessLoginAnimation() {
+      return new Promise(resolve => {
+        const overlay = document.getElementById('loginSuccessOverlay');
+        overlay.style.display = 'flex';
+        setTimeout(() => {
+          overlay.style.display = 'none';
+          resolve();
+        }, 1450);
+      });
+    }
+
+    async function checkPass() {
+      const errEl = document.getElementById('err');
+      const loginBtn = document.getElementById('loginBtn');
+      const email = document.getElementById('adminEmail').value.trim();
+      const password = document.getElementById('pass').value;
+
+      if (!email || !password) {
+        errEl.innerText = 'Email এবং Password দিন!';
+        errEl.style.display = 'block';
+        return;
+      }
+
+      loginBtn.disabled = true;
+      try {
+        await auth.signInWithEmailAndPassword(email, password);
+        wrongAttempts = 0;
+        document.getElementById('pass').value = '';
+        closeLogin();
+        await showSuccessLoginAnimation();
+        openUploadModalWithData();
+        loadGallery();
+      } catch (e) {
+        wrongAttempts++;
+        document.getElementById('pass').value = '';
+        errEl.innerText = 'Wrong Email or Password!';
+        errEl.style.display = 'block';
+        if (wrongAttempts >= 2) {
+          wrongAttempts = 0;
+          await handleSecurityCheck(email);
+        }
+      } finally {
+        loginBtn.disabled = false;
+      }
+    }
+
+    // Enter কী চাপলেও যেন Login কাজ করে
+    document.getElementById('pass').addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        checkPass();
+      }
+    });
+
+    function closeUpload() {
+      document.getElementById('uploadModal').style.display = 'none';
+      document.getElementById('upStatus').innerText = '';
+      document.getElementById('lsSaveStatus').innerText = '';
+      document.getElementById('bookSaveStatus').innerText = '';
+    }
+
+    async function logout() {
+      await auth.signOut();
+      closeUpload();
+      loadGallery();
+    }
+
+    /* গ্যালারির ছবিতে ক্লিক করলে বড় হবে এবং Alan Walker মিউজিক বাজবে */
+    function openView(src, id) {
+      currentViewSrc = src;
+      currentViewId = id;
+      document.getElementById('viewImg').src = src;
+      document.getElementById('viewModal').style.display = 'flex';
+      document.getElementById('viewDelBtn').style.display = isAdmin() ? 'block' : 'none';
+
+      stopOtherAudios('galleryMusic');
+
+      const gAudio = document.getElementById('galleryMusic');
+      gAudio.currentTime = 0;
+      gAudio.play().catch(err => console.log('Gallery music error:', err));
+    }
+
+    function closeView() {
+      document.getElementById('viewModal').style.display = 'none';
+      currentViewId = null;
+      const gAudio = document.getElementById('galleryMusic');
+      gAudio.pause();
+      gAudio.currentTime = 0;
+    }
+
+    function deleteCurrentImg() {
+      if (currentViewId) deleteImg(currentViewId);
+      closeView();
+    }
+
+    /* ডাবল ছবি প্রতিরোধসহ গ্যালারি লোড ফাংশন */
+    function loadGallery() {
+      if (isLoadingGallery) return;
+      isLoadingGallery = true;
+
+      const grid = document.getElementById('gallery');
+      const no = document.getElementById('noImg');
+      const countBadge = document.getElementById('photoCount');
+      const adminActive = isAdmin();
+
+      db.collection('himel_photos').orderBy('createdAt', 'desc').get().then(snap => {
+        grid.innerHTML = '';
+        if (snap.empty) {
+          no.innerText = 'No photos yet';
+          no.style.display = 'block';
+          countBadge.innerText = '0 Photos';
+          return;
+        }
+
+        no.style.display = 'none';
+        const fragment = document.createDocumentFragment();
+        const seenDocs = new Set();
+        let count = 0;
+
+        snap.forEach(d => {
+          if (seenDocs.has(d.id)) return;
+          seenDocs.add(d.id);
+
+          const data = d.data();
+          const id = d.id;
+          if (data && data.image) {
+            count++;
+            const item = document.createElement('div');
+            item.className = `g-item ${adminActive ? 'admin' : ''}`;
+
+            const img = document.createElement('img');
+            img.src = data.image;
+            img.alt = 'Gallery Photo';
+            img.onclick = () => openView(data.image, id);
+
+            const delBtn = document.createElement('button');
+            delBtn.className = 'delBtn';
+            delBtn.innerHTML = '<i class="fas fa-times"></i>';
+            delBtn.onclick = (e) => {
+              e.stopPropagation();
+              deleteImg(id);
+            };
+
+            item.appendChild(img);
+            item.appendChild(delBtn);
+            fragment.appendChild(item);
+          }
+        });
+
+        grid.appendChild(fragment);
+        countBadge.innerText = count + (count === 1 ? ' Photo' : ' Photos');
+      }).catch(e => {
+        no.innerText = 'Error: ' + e.message;
+        no.style.display = 'block';
+        countBadge.innerText = '0';
+      }).finally(() => {
+        isLoadingGallery = false;
+      });
+    }
+
+    function smartCompressImage(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.readAsDataURL(file);
+        reader.onload = event => {
+          const img = new Image();
+          img.src = event.target.result;
+          img.onload = () => {
+            let maxWidth = 900;
+            let quality = 0.75;
+            let dataUrl = '';
+
+            for (let attempt = 0; attempt < 5; attempt++) {
+              const canvas = document.createElement('canvas');
+              let width = img.width;
+              let height = img.height;
+
+              if (width > maxWidth) {
+                height = Math.round((height * maxWidth) / width);
+                width = maxWidth;
+              }
+
+              canvas.width = width;
+              canvas.height = height;
+              const ctx = canvas.getContext('2d');
+              ctx.drawImage(img, 0, 0, width, height);
+
+              dataUrl = canvas.toDataURL('image/jpeg', quality);
+              const byteSize = new Blob([dataUrl]).size;
+              if (byteSize < 800000) {
+                break;
+              }
+
+              maxWidth = Math.round(maxWidth * 0.75);
+              quality = Math.max(0.4, quality - 0.12);
+            }
+            resolve(dataUrl);
+          };
+          img.onerror = err => reject(err);
+        };
+        reader.onerror = err => reject(err);
+      });
+    }
+
+    async function uploadImg() {
+      const fileInput = document.getElementById('fileInput');
+      const file = fileInput.files[0];
+      if (!file) return alert('Select image');
+      if (!isAdmin()) return alert('Login first!');
+      const status = document.getElementById('upStatus');
+      const uploadBtn = document.getElementById('uploadBtn');
+      status.style.color = '#a1a1aa';
+      status.innerText = 'Optimizing & Uploading...';
+      uploadBtn.disabled = true;
+
+      try {
+        const safeBase64 = await smartCompressImage(file);
+        await db.collection('himel_photos').add({
+          image: safeBase64,
+          createdAt: firebase.firestore.FieldValue.serverTimestamp()
+        });
+        status.style.color = '#22c55e';
+        status.innerText = 'Uploaded Successfully!';
+        fileInput.value = '';
+        loadGallery();
+        setTimeout(() => {
+          uploadBtn.disabled = false;
+          closeUpload();
+        }, 1000);
+      } catch (err) {
+        console.error(err);
+        status.style.color = '#ff4444';
+        status.innerText = 'Error: ' + err.message;
+        uploadBtn.disabled = false;
+      }
+    }
+
+    function deleteImg(id) {
+      if (!isAdmin()) return alert('Only Admin can delete!');
+      if (!confirm('এই ছবিটা ডিলেট করবে?')) return;
+      db.collection('himel_photos').doc(id).delete().then(() => {
+        loadGallery();
+      }).catch(e => alert(e.message));
+    }
+
+    loadGallery();
+
+    /* ========================================================== H1 PRO TYPING (61s Offline-Ready Single Mode Engine) ========================================================== */
+    const H1_SECONDS = 61;
+    const H1_WORDS = [
+      "system", "network", "keyboard", "developer", "creative", "speed", "accuracy",
+      "future", "digital", "project", "program", "window", "screen", "memory",
+      "galaxy", "planet", "energy", "focus", "success", "practice", "modern",
+      "design", "cloud", "server", "mobile", "laptop", "signal", "python",
+      "browser", "script", "engine", "vision", "rocket", "coffee", "silence",
+      "journey", "student", "library", "history", "science", "nature", "freedom"
+    ];
+
+    let h1WordList = [];
+    let h1WordIdx = 0;
+    let h1CurrentChars = [];
+    let h1TimeLeft = H1_SECONDS;
+    let h1Timer = null;
+    let h1Active = false;
+    let h1Done = false;
+    let h1Correct = 0;
+    let h1Keys = 0;
+    let h1Sound = true;
+
+    const H1AudioCtx = window.AudioContext || window.webkitAudioContext;
+    let h1Ctx = null;
+
+    function h1Beep(isErr) {
+      if (!h1Sound) return;
+      try {
+        if (!h1Ctx) h1Ctx = new H1AudioCtx();
+        if (h1Ctx.state === 'suspended') h1Ctx.resume();
+        const now = h1Ctx.currentTime;
+
+        const osc1 = h1Ctx.createOscillator();
+        const gain1 = h1Ctx.createGain();
+        osc1.connect(gain1);
+        gain1.connect(h1Ctx.destination);
+        osc1.type = isErr ? 'sawtooth' : 'triangle';
+        osc1.frequency.setValueAtTime(isErr ? 165 : 290, now);
+        osc1.frequency.exponentialRampToValueAtTime(isErr ? 68 : 78, now + 0.055);
+        gain1.gain.setValueAtTime(isErr ? 0.11 : 0.14, now);
+        gain1.gain.exponentialRampToValueAtTime(0.001, now + 0.055);
+        osc1.start(now);
+        osc1.stop(now + 0.055);
+
+        if (!isErr) {
+          const osc2 = h1Ctx.createOscillator();
+          const gain2 = h1Ctx.createGain();
+          osc2.connect(gain2);
+          gain2.connect(h1Ctx.destination);
+          osc2.type = 'square';
+          osc2.frequency.setValueAtTime(620, now);
+          osc2.frequency.exponentialRampToValueAtTime(190, now + 0.025);
+          gain2.gain.setValueAtTime(0.05, now);
+          gain2.gain.exponentialRampToValueAtTime(0.001, now + 0.025);
+          osc2.start(now);
+          osc2.stop(now + 0.025);
+        }
+      } catch (_) {}
+    }
+
+    function toggleH1Sound(e) {
+      if (e) e.stopPropagation();
+      h1Sound = !h1Sound;
+      document.getElementById('h1tpSoundBtn').textContent = h1Sound ? 'Sound: ON' : 'Sound: OFF';
+      focusH1Typing();
+    }
+
+    function pickH1Words(n) {
+      const list = [];
+      for (let i = 0; i < n; i++) {
+        list.push(H1_WORDS[Math.floor(Math.random() * H1_WORDS.length)]);
+      }
+      return list;
+    }
+
+    function getH1Best() {
+      const v = parseInt(localStorage.getItem('h1_pro_typing_best_score') || '0', 10);
+      const best = Number.isFinite(v) ? v : 0;
+      document.getElementById('h1tpBest').textContent = best;
+      return best;
+    }
+
+    function renderH1Words() {
+      const box = document.getElementById('h1tpWords');
+      if (!box) return;
+      box.innerHTML = '';
+
+      h1WordList.forEach((wStr, wIdx) => {
+        const wDiv = document.createElement('div');
+        wDiv.className = 'h1tp-word' + (wIdx === h1WordIdx ? ' current-word' : '');
+        wDiv.id = 'h1tp-w-' + wIdx;
+
+        for (let c = 0; c < wStr.length; c++) {
+          const sp = document.createElement('span');
+          sp.className = 'h1tp-char';
+          sp.textContent = wStr[c];
+          if (wIdx === h1WordIdx) {
+            if (c < h1CurrentChars.length) {
+              sp.classList.add(h1CurrentChars[c] === wStr[c] ? 'ok' : 'bad');
+            } else if (c === h1CurrentChars.length) {
+              sp.classList.add('caret');
+            }
+          }
+          wDiv.appendChild(sp);
+        }
+
+        if (wIdx === h1WordIdx && h1CurrentChars.length > wStr.length) {
+          for (let extra = wStr.length; extra < h1CurrentChars.length; extra++) {
+            const ex = document.createElement('span');
+            ex.className = 'h1tp-char bad';
+            ex.textContent = h1CurrentChars[extra];
+            wDiv.appendChild(ex);
+          }
+          wDiv.classList.add('end-caret');
+        } else if (wIdx === h1WordIdx && h1CurrentChars.length === wStr.length) {
+          wDiv.classList.add('end-caret');
+        }
+
+        box.appendChild(wDiv);
+      });
+
+      const curEl = document.getElementById('h1tp-w-' + h1WordIdx);
+      if (curEl) curEl.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
+
+    function updateH1Stats() {
+      const elapsed = Math.max(1, H1_SECONDS - h1TimeLeft);
+      const wpm = (h1Active || h1Done) ? Math.round((h1Correct / 5) / (elapsed / 60)) : 0;
+      const acc = h1Keys > 0 ? Math.max(0, Math.round((h1Correct / h1Keys) * 100)) : 100;
+      document.getElementById('h1tpWpm').textContent = wpm;
+      document.getElementById('h1tpAcc').textContent = acc + '%';
+      return { wpm, acc };
+    }
+
+    function startH1Timer() {
+      if (h1Active || h1Done) return;
+      h1Active = true;
+      h1Timer = setInterval(() => {
+        h1TimeLeft--;
+        document.getElementById('h1tpTimer').textContent = h1TimeLeft + 's';
+        updateH1Stats();
+        if (h1TimeLeft <= 0) finishH1Typing();
+      }, 1000);
+    }
+
+    function finishH1Typing() {
+      clearInterval(h1Timer);
+      h1Active = false;
+      h1Done = true;
+      document.getElementById('h1tpTimer').textContent = '0s';
+      const { wpm, acc } = updateH1Stats();
+      let best = getH1Best();
+      if (wpm > best) {
+        best = wpm;
+        localStorage.setItem('h1_pro_typing_best_score', String(best));
+        document.getElementById('h1tpBest').textContent = best;
+      }
+      document.getElementById('h1tpSummaryText').textContent = `Speed: ${wpm} WPM • Accuracy: ${acc}% • Best: ${best} WPM`;
+      document.getElementById('h1tpSummary').style.display = 'block';
+    }
+
+    function resetH1Typing(e) {
+      if (e) e.stopPropagation();
+      clearInterval(h1Timer);
+      h1Active = false;
+      h1Done = false;
+      h1TimeLeft = H1_SECONDS;
+      h1WordIdx = 0;
+      h1CurrentChars = [];
+      h1Correct = 0;
+      h1Keys = 0;
+      h1WordList = pickH1Words(60);
+
+      document.getElementById('h1tpTimer').textContent = H1_SECONDS + 's';
+      document.getElementById('h1tpWpm').textContent = '0';
+      document.getElementById('h1tpAcc').textContent = '100%';
+      document.getElementById('h1tpSummary').style.display = 'none';
+      document.getElementById('h1tpHiddenInput').value = '';
+      getH1Best();
+      renderH1Words();
+      focusH1Typing();
+    }
+
+    function processH1Char(ch) {
+      if (h1Done || !ch || ch.length !== 1) return;
+      if (!h1Active) startH1Timer();
+      const targetWord = h1WordList[h1WordIdx] || '';
+
+      if (ch === ' ') {
+        if (h1CurrentChars.length === 0) return;
+        if (targetWord === h1CurrentChars.join('')) h1Correct += 1;
+        h1Keys += 1;
+        h1WordIdx++;
+        h1CurrentChars = [];
+        if (h1WordIdx >= h1WordList.length - 12) {
+          h1WordList = h1WordList.concat(pickH1Words(30));
+        }
+        h1Beep(false);
+        renderH1Words();
+        updateH1Stats();
+        return;
+      }
+
+      h1CurrentChars.push(ch);
+      h1Keys += 1;
+      const idx = h1CurrentChars.length - 1;
+      if (idx < targetWord.length && ch === targetWord[idx]) {
+        h1Correct += 1;
+        h1Beep(false);
+      } else {
+        h1Beep(true);
+      }
+      renderH1Words();
+      updateH1Stats();
+    }
+
+    function backspaceH1CurrentWord() {
+      if (h1Done || h1CurrentChars.length <= 0) return;
+      const removed = h1CurrentChars.pop();
+      const targetWord = h1WordList[h1WordIdx] || '';
+      const pos = h1CurrentChars.length;
+      if (pos < targetWord.length && removed === targetWord[pos]) {
+        h1Correct = Math.max(0, h1Correct - 1);
+      }
+      h1Beep(false);
+      renderH1Words();
+      updateH1Stats();
+    }
+
+    function focusH1Typing() {
+      const inp = document.getElementById('h1tpHiddenInput');
+      if (inp) inp.focus();
+    }
+
+    function openH1TypingModal() {
+      document.getElementById('h1TypingModal').style.display = 'flex';
+      resetH1Typing();
+    }
+
+    function closeH1TypingModal() {
+      if (!navigator.onLine) return;
+      clearInterval(h1Timer);
+      h1Active = false;
+      document.getElementById('h1TypingModal').style.display = 'none';
+    }
+
+    function handleH1BackdropClick() {
+      if (navigator.onLine) closeH1TypingModal();
+    }
+
+    function applyOnlineOfflineView() {
+      const offline = !navigator.onLine;
+      const adminTop = document.querySelector('.admin-top');
+      const cardEl = document.querySelector('.card');
+      const triggers = document.querySelectorAll('.gallery-trigger');
+      const modal = document.getElementById('h1TypingModal');
+      const closeBtn = document.getElementById('h1tpCloseBtn');
+
+      if (offline) {
+        if (adminTop) adminTop.style.display = 'none';
+        if (cardEl) cardEl.style.display = 'none';
+        triggers.forEach(el => { el.style.display = 'none'; });
+        if (closeBtn) closeBtn.style.display = 'none';
+        modal.classList.add('offline-only-mode');
+        if (!h1Active && h1WordList.length === 0) resetH1Typing();
+        focusH1Typing();
+      } else {
+        if (adminTop) adminTop.style.display = '';
+        if (cardEl) cardEl.style.display = '';
+        triggers.forEach(el => { el.style.display = ''; });
+        if (closeBtn) closeBtn.style.display = '';
+        modal.classList.remove('offline-only-mode');
+      }
+    }
+
+    const h1HiddenInput = document.getElementById('h1tpHiddenInput');
+
+    h1HiddenInput.addEventListener('beforeinput', (e) => {
+      if (e.inputType === 'deleteContentBackward') {
+        e.preventDefault();
+        backspaceH1CurrentWord();
+      }
+    });
+
+    h1HiddenInput.addEventListener('input', () => {
+      if (!h1HiddenInput.value) return;
+      const last = h1HiddenInput.value.slice(-1);
+      h1HiddenInput.value = '';
+      processH1Char(last);
+    });
+
+    window.addEventListener('keydown', (e) => {
+      const modalOpen = document.getElementById('h1TypingModal').style.display === 'flex' || !navigator.onLine;
+      if (!modalOpen) return;
+      if (e.key === 'Tab') {
+        e.preventDefault();
+        resetH1Typing();
+        return;
+      }
+      if (document.activeElement !== h1HiddenInput && !h1Done) {
+        focusH1Typing();
+      }
+      if (e.key === 'Backspace') {
+        e.preventDefault();
+        backspaceH1CurrentWord();
+      }
+    });
+
+    window.addEventListener('online', applyOnlineOfflineView);
+    window.addEventListener('offline', applyOnlineOfflineView);
+    applyOnlineOfflineView();
+  </script>
+</body>
+</html>
 ```
